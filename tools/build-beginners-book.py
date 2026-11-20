@@ -23,6 +23,8 @@ from reportlab.lib.utils import ImageReader
 from reportlab.pdfgen import canvas
 
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "book" / "KernelESP_Beginners_Book.pdf"
 ASSETS = ROOT / "book" / "assets"
